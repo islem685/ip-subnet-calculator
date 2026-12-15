@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>IP Subnet Calculator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>IP Subnet Calculator</h1>
+
+        <p>Calculate your IPv4 subnet information.</p>
+
+        <label for="ip">Enter an IP address:</label>
+
+        <input
+            type="text"
+            id="ip"
+            placeholder="192.168.1.0/26"
+        >
+
+        <button id="calculateBtn">Calculate</button>
+
+        <div id="results"></div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

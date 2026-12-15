@@ -1,0 +1,60 @@
+/* Configuration generale */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Conteneur principal */
+.container {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Titre */
+h1 {
+    color: #1e3a8a;
+    text-align: center;
+}
+
+/* Description */
+p {
+    color: #64748b;
+    text-align: center;
+}
+
+/* Champ IP */
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Bouton */
+button {
+    width: 100%;
+    padding: 13px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Effet au survol */
+button:hover {
+    background-color: #1d4ed8;
+}
